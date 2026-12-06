@@ -1,7 +1,7 @@
 {
   "version": "2.2.1",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T13:10:04.423Z",
+  "releasedAt": "2026-12-06T13:16:32.553Z",
   "notes": "Iris v2.2.1 — Fix Color Studio filmstrip preview sync + add Lightroom-style per-photo Develop & Group Sync + Multi-Group Export + Lightroom Shadows (-100..+100)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
   "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Installer.dmg",
