@@ -1,10 +1,10 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T13:04:39.193Z",
-  "notes": "Iris v2.2.0 — AI Face Search (AuraFace-v1 CoreML 512-dim, Apache-2.0, Recursive Multi-Camera Folder Scan, 0.08s Disk Cache .iris_faces_v2.bin, Reveal in Finder, Copy Matched Photos) + Iris Smart Tone (EXIF Camera-Aware Natural/Pro Look) + 60,000-Photo Batch Capacity + 4096px Retina Zoom + Live EXIF Info + 5-Layer Localhost Security",
+  "releasedAt": "2026-12-06T13:10:04.423Z",
+  "notes": "Iris v2.2.1 — Fix Color Studio filmstrip preview sync + add Lightroom-style per-photo Develop & Group Sync + Multi-Group Export + Lightroom Shadows (-100..+100)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.0/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.0/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.0/Iris-Mac.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Mac.zip"
 }
