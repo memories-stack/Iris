@@ -1,10 +1,10 @@
 {
-  "version": "2.2.8",
+  "version": "2.2.9",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T20:31:31.436Z",
-  "notes": "Iris v2.2.8 — Authentic Lightroom Classic Basic Panel (Auto/B&W/HDR pills, WB presets, Temp/Tint/Vibrance/Saturation color-gradient tracks, right-aligned labels)",
+  "releasedAt": "2026-12-06T20:34:43.173Z",
+  "notes": "Iris v2.2.9 — Complete Lightroom Classic Visual Parity (Colored HSL & Calibration tracks, Color Grading circle icon bar, Live 1:1 Detail Loupe box)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.8/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.8/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.8/Iris-Mac.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.9/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.9/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.9/Iris-Mac.zip"
 }
