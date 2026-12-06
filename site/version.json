@@ -1,10 +1,10 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T13:16:32.553Z",
-  "notes": "Iris v2.2.1 — Fix Color Studio filmstrip preview sync + add Lightroom-style per-photo Develop & Group Sync + Multi-Group Export + Lightroom Shadows (-100..+100)",
+  "releasedAt": "2026-12-06T13:20:59.386Z",
+  "notes": "Iris v2.2.2 — Fix cross-folder image cache collision (mtime+size cache-buster & no-cache headers) so Filmstrip thumbnails and preview always match 100%",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.1/Iris-Mac.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.2/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.2/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.2/Iris-Mac.zip"
 }
