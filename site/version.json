@@ -1,10 +1,10 @@
 {
-  "version": "2.2.5",
+  "version": "2.2.6",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T20:11:18.381Z",
-  "notes": "Iris v2.2.5 — Full Lightroom Classic Develop Panel (7 Working Panels: Basic EV/-100..+100, Tone Curve, Color Mixer, Color Grading, Detail, Effects, Calibration + Eye Bypass Toggles + Previous/Reset Dock)",
+  "releasedAt": "2026-12-06T20:13:46.591Z",
+  "notes": "Iris v2.2.6 — Replace emoji icons with crisp monochrome Lightroom Classic SVG icons across Develop tool strip & eye bypass toggles",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Mac.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.6/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.6/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.6/Iris-Mac.zip"
 }
