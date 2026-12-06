@@ -1,10 +1,10 @@
 {
-  "version": "2.2.4",
+  "version": "2.2.5",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-06T19:35:48.587Z",
-  "notes": "Iris v2.2.4 — Preserve Camera/App Star Ratings (XMP) on Export + Export Metadata Control (Keep All + Rating / Remove GPS / Remove All Info)",
+  "releasedAt": "2026-12-06T20:11:18.381Z",
+  "notes": "Iris v2.2.5 — Full Lightroom Classic Develop Panel (7 Working Panels: Basic EV/-100..+100, Tone Curve, Color Mixer, Color Grading, Detail, Effects, Calibration + Eye Bypass Toggles + Previous/Reset Dock)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.4/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.4/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.4/Iris-Mac.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.2.5/Iris-Mac.zip"
 }
