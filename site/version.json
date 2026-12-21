@@ -1,7 +1,7 @@
 {
   "version": "2.3.2",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-21T06:35:15.857Z",
+  "releasedAt": "2026-12-21T06:37:18.709Z",
   "notes": "Iris v2.3.2 — Default Face Search match threshold tuned to 50% (double-click resets to 50%)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
   "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.2/Iris-Installer.dmg",
