@@ -1,10 +1,12 @@
 {
   "version": "2.3.0",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-08T03:55:23.077Z",
+  "releasedAt": "2026-12-21T02:31:36.708Z",
   "notes": "Iris v2.3.0 — Lightroom Classic AI Masking (Apple Vision Subject & Background Segmentation, Radial Gradient, Linear Gradient, Brush, Red Overlay & Metal Export Support)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
   "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Installer.dmg",
   "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Mac.zip"
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Mac.zip",
+  "winSetupUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Windows-Setup.exe",
+  "winZipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Windows.zip"
 }
