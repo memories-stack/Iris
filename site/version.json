@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "minNativeVersion": "2.2.0",
-  "releasedAt": "2026-12-21T02:31:36.708Z",
-  "notes": "Iris v2.3.0 — Lightroom Classic AI Masking (Apple Vision Subject & Background Segmentation, Radial Gradient, Linear Gradient, Brush, Red Overlay & Metal Export Support)",
+  "releasedAt": "2026-12-21T06:28:48.049Z",
+  "notes": "Iris v2.3.1 — Native Windows Desktop App (Edge WebView2 + Multi-Core AI Blur/Color/Face Search + RAW Support + Taskbar Icon Lock & OS-Aware OTA)",
   "htmlUrl": "https://memories-stack.github.io/Iris/Iris-Offline.html",
-  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Installer.dmg",
-  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Installer.pkg",
-  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Mac.zip",
-  "winSetupUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Windows-Setup.exe",
-  "winZipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.0/Iris-Windows.zip"
+  "dmgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.1/Iris-Installer.dmg",
+  "pkgUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.1/Iris-Installer.pkg",
+  "zipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.1/Iris-Mac.zip",
+  "winSetupUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.1/Iris-Windows-Setup.exe",
+  "winZipUrl": "https://github.com/memories-stack/Iris/releases/download/v2.3.1/Iris-Windows.zip"
 }
